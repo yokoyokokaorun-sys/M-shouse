@@ -44,7 +44,7 @@ const T = {
     rulesH: "ハウスルール",
     rules: ["チェックイン 16:00以降／チェックアウト 10:00", "日本の法律により、宿泊者全員の事前登録が必要です", "玄関で靴を脱いでお上がりください。畳の上にはスーツケースを置かないでください", "マンションの一室です。21:00〜翌7:00は特にお静かに", "全面禁煙（電子タバコ含む）・パーティー禁止・ペット不可", "ご予約人数以外の方の立ち入り・宿泊はご遠慮ください", "チェックアウト時は食器を洗い、窓を閉めてエアコンをお切りください"],
     faqH: "よくあるご質問",
-    faq: [["何名まで泊まれますか？", "最大7名です。ベッド5台（うちソファベッド2台）と布団1組をご用意しています。ゆったり過ごすなら3〜5名がおすすめです。"], ["小さな子ども連れでも大丈夫？", "ベビーチェアとお子さま用の食器があります。2歳未満のお子さまは宿泊料金無料ですが、宿泊人数には含めてください。"], ["チェックインの方法は？", "キーボックスによるセルフチェックインです。宿泊者全員の登録完了後、到着日に暗証番号と入り方をお送りします。"], ["アーリーチェックイン・レイトチェックアウトは？", "レイトチェックアウトはお受けしていません。アーリーチェックインは、当日の清掃が早く終わった場合にご案内できることがあります。"]],
+    faq: [["何名まで泊まれますか？", "最大7名です。ベッド5台（うちソファベッド2台）と布団1組をご用意しています。ゆったり過ごすなら3〜5名がおすすめです。"], ["小さな子ども連れでも大丈夫？", "ベビーチェアとお子さま用の食器があります。2歳未満のお子さまは宿泊料金無料ですが、宿泊人数には含めてください。"], ["チェックインの方法は？", "キーボックスによるセルフチェックインです。宿泊者全員の登録完了後、到着日に暗証番号と入り方をお送りします。"], ["チェックイン前に荷物を置けますか？", "12:00以降であれば、チェックイン前にご自身でお荷物をお部屋に置いていただけます。清掃中の場合がありますので、あらかじめご了承ください。"], ["アーリーチェックイン・レイトチェックアウトは？", "レイトチェックアウトはお受けしていません。アーリーチェックインは、当日の清掃が早く終わった場合にご案内できることがあります。"]],
     ctaH: "名古屋の旅は、エムズハウス栄で。",
     capDiningView: "ダイニングから、和室とリビングを見通して。", capNight: "夜のリビング。コーヒーを淹れて、今日の話を。", capCoffee: "コーヒーの道具はひと通りそろっています。",
     capLiving: "みんなで集まれるリビング。", capTable: "丸テーブルから、和室とリビングまで見通せます。", capBed: "和室のベッドは木の格子のヘッドボード。", capSliding: "引き戸を閉じれば別々の寝室に。", capBedDetail: "枕元のしつらえ。壁の枝ものが和のアクセントに。", capKitchen: "IHクッキングヒーターのキッチン。", capCookware: "鍋・フライパン・包丁など、調理器具がひと通り。", capTableware: "白い食器とカトラリー、箸も人数分。", capBaby: "ベビーチェアと子ども用の食器。"
@@ -92,7 +92,7 @@ const T = {
     rulesH: "House rules",
     rules: ["Check-in from 16:00 / check-out by 10:00", "Japanese law requires every guest to register before arrival", "Please take off your shoes at the entrance, and keep suitcases off the tatami", "This is a residential building — please keep quiet, especially 21:00–7:00", "No smoking (incl. e-cigarettes), no parties, no pets", "Only registered guests may enter or stay", "At check-out, please wash the dishes, close the windows and turn off the AC"],
     faqH: "FAQ",
-    faq: [["How many people can stay?", "Up to 7 guests, with 5 beds (including 2 sofa beds) and 1 futon. 3–5 guests is the most comfortable."], ["Is it good for small children?", "Yes — we have a baby chair and kids' tableware. Children under 2 stay free, but please include them in the guest count."], ["How do I check in?", "Self check-in with a key box. Once all guests have registered, we send the code and instructions on your arrival day."], ["Early check-in or late check-out?", "Late check-out isn't available. Early check-in may be possible if cleaning finishes early that day."]],
+    faq: [["How many people can stay?", "Up to 7 guests, with 5 beds (including 2 sofa beds) and 1 futon. 3–5 guests is the most comfortable."], ["Is it good for small children?", "Yes — we have a baby chair and kids' tableware. Children under 2 stay free, but please include them in the guest count."], ["How do I check in?", "Self check-in with a key box. Once all guests have registered, we send the code and instructions on your arrival day."], ["Can I drop off my luggage before check-in?", "Yes — from 12:00 you can leave your luggage in the room yourself before check-in. Please note that cleaning may still be in progress."], ["Early check-in or late check-out?", "Late check-out isn't available. Early check-in may be possible if cleaning finishes early that day."]],
     ctaH: "Make M's House Sakae your home in Nagoya.",
     capDiningView: "From the dining room, looking through to the tatami room and living area.", capNight: "The living room at night.", capCoffee: "Everything you need for a good cup of coffee.",
     capLiving: "A living room for everyone.", capTable: "From the round table you can see into every room.", capBed: "Wooden lattice headboard in the tatami room.", capSliding: "Close the sliding door for two separate bedrooms.", capBedDetail: "A Japanese touch at the bedside.", capKitchen: "Kitchen with IH cooktop.", capCookware: "Pots, pans, knives and more.", capTableware: "White tableware and chopsticks for everyone.", capBaby: "Baby chair and kids' tableware."
@@ -140,7 +140,7 @@ const T = {
     rulesH: "入住须知",
     rules: ["16:00 后入住／10:00 前退房", "根据日本法律，所有入住者须提前登记", "请在玄关脱鞋，行李箱请勿放在榻榻米上", "本房源位于住宅楼内，21:00–次日7:00 请务必保持安静", "全面禁烟（含电子烟）·禁止聚会·谢绝宠物", "非预订人员不得进入或留宿", "退房时请清洗餐具、关好窗户并关闭空调"],
     faqH: "常见问题",
-    faq: [["最多可以住几个人？", "最多7人。共有5张床（含2张沙发床）和1套被褥。3〜5人入住最宽敞舒适。"], ["适合带小孩入住吗？", "备有儿童餐椅和儿童餐具。2岁以下儿童免住宿费，但请计入入住人数。"], ["如何办理入住？", "通过密码钥匙盒自助入住。所有入住者完成登记后，我们会在到达当天发送密码和入住方法。"], ["可以提前入住或延迟退房吗？", "不提供延迟退房。如当天清扫提前完成，有时可以提前入住。"]],
+    faq: [["最多可以住几个人？", "最多7人。共有5张床（含2张沙发床）和1套被褥。3〜5人入住最宽敞舒适。"], ["适合带小孩入住吗？", "备有儿童餐椅和儿童餐具。2岁以下儿童免住宿费，但请计入入住人数。"], ["如何办理入住？", "通过密码钥匙盒自助入住。所有入住者完成登记后，我们会在到达当天发送密码和入住方法。"], ["入住前可以先放行李吗？", "12:00以后，您可以在入住前自行将行李放入房间。届时可能仍在清扫中，敬请谅解。"], ["可以提前入住或延迟退房吗？", "不提供延迟退房。如当天清扫提前完成，有时可以提前入住。"]],
     ctaH: "名古屋之旅，就住 M's House 荣。",
     capDiningView: "从餐厅望向和室与客厅。", capNight: "夜晚的客厅。", capCoffee: "咖啡器具一应俱全。",
     capLiving: "大家可以围坐的客厅。", capTable: "坐在圆桌旁即可望见各个房间。", capBed: "和室的木格床头板。", capSliding: "关上推拉门即成两间独立卧室。", capBedDetail: "床头的和风点缀。", capKitchen: "电磁炉厨房。", capCookware: "锅、平底锅、刀具等厨具齐全。", capTableware: "白色餐具和筷子，人数份。", capBaby: "儿童餐椅和儿童餐具。"
@@ -188,7 +188,7 @@ const T = {
     rulesH: "入住須知",
     rules: ["16:00 後入住／10:00 前退房", "依日本法律，所有住客須事先登記", "請在玄關脫鞋，行李箱請勿放在榻榻米上", "本房源位於住宅大樓內，21:00–翌日7:00 請特別保持安靜", "全面禁菸（含電子菸）·禁止派對·恕不接受寵物", "非預訂人員不得進入或留宿", "退房時請清洗餐具、關好窗戶並關閉冷氣"],
     faqH: "常見問題",
-    faq: [["最多可以住幾個人？", "最多7人。共有5張床（含2張沙發床）與1套被褥。3〜5人入住最寬敞舒適。"], ["適合帶小孩入住嗎？", "備有兒童餐椅與兒童餐具。2歲以下兒童免住宿費，但請計入入住人數。"], ["如何辦理入住？", "透過密碼鑰匙盒自助入住。所有住客完成登記後，我們會在抵達當天傳送密碼與入住方式。"], ["可以提早入住或延後退房嗎？", "不提供延後退房。若當天清潔提早完成，有時可提早入住。"]],
+    faq: [["最多可以住幾個人？", "最多7人。共有5張床（含2張沙發床）與1套被褥。3〜5人入住最寬敞舒適。"], ["適合帶小孩入住嗎？", "備有兒童餐椅與兒童餐具。2歲以下兒童免住宿費，但請計入入住人數。"], ["如何辦理入住？", "透過密碼鑰匙盒自助入住。所有住客完成登記後，我們會在抵達當天傳送密碼與入住方式。"], ["入住前可以先放行李嗎？", "12:00以後，您可以在入住前自行將行李放入房間。屆時可能仍在清潔中，敬請見諒。"], ["可以提早入住或延後退房嗎？", "不提供延後退房。若當天清潔提早完成，有時可提早入住。"]],
     ctaH: "名古屋之旅，就住 M's House 榮。",
     capDiningView: "從餐廳望向和室與客廳。", capNight: "夜晚的客廳。", capCoffee: "咖啡器具一應俱全。",
     capLiving: "大家可以圍坐的客廳。", capTable: "坐在圓桌旁即可望見各個房間。", capBed: "和室的木格床頭板。", capSliding: "關上拉門即成兩間獨立臥室。", capBedDetail: "床邊的和風點綴。", capKitchen: "電磁爐廚房。", capCookware: "鍋、平底鍋、刀具等廚具齊全。", capTableware: "白色餐具與筷子，人數份。", capBaby: "兒童餐椅與兒童餐具。"
@@ -236,7 +236,7 @@ const T = {
     rulesH: "하우스 룰",
     rules: ["체크인 16:00 이후 / 체크아웃 10:00", "일본 법률에 따라 모든 숙박객의 사전 등록이 필요합니다", "현관에서 신발을 벗어 주세요. 다다미 위에는 캐리어를 두지 마세요", "주거용 맨션입니다. 21:00~다음 날 7:00에는 특히 조용히 해 주세요", "전면 금연(전자담배 포함)·파티 금지·반려동물 불가", "예약 인원 외의 출입·숙박은 삼가 주세요", "체크아웃 시 식기를 씻고, 창문을 닫고 에어컨을 꺼 주세요"],
     faqH: "자주 묻는 질문",
-    faq: [["몇 명까지 숙박할 수 있나요?", "최대 7명입니다. 침대 5개(소파베드 2개 포함)와 이불 1세트가 있어요. 3~5명이 가장 여유롭게 지낼 수 있어요."], ["어린아이와 함께 가도 괜찮나요?", "유아용 의자와 어린이 식기가 있어요. 2세 미만은 숙박 요금이 무료지만 숙박 인원에는 포함해 주세요."], ["체크인은 어떻게 하나요?", "키박스를 이용한 셀프 체크인입니다. 모든 숙박객의 등록이 완료되면 도착일에 비밀번호와 들어오는 방법을 보내드려요."], ["얼리 체크인·레이트 체크아웃이 가능한가요?", "레이트 체크아웃은 불가합니다. 당일 청소가 일찍 끝나면 얼리 체크인을 안내해 드릴 수 있어요."]],
+    faq: [["몇 명까지 숙박할 수 있나요?", "최대 7명입니다. 침대 5개(소파베드 2개 포함)와 이불 1세트가 있어요. 3~5명이 가장 여유롭게 지낼 수 있어요."], ["어린아이와 함께 가도 괜찮나요?", "유아용 의자와 어린이 식기가 있어요. 2세 미만은 숙박 요금이 무료지만 숙박 인원에는 포함해 주세요."], ["체크인은 어떻게 하나요?", "키박스를 이용한 셀프 체크인입니다. 모든 숙박객의 등록이 완료되면 도착일에 비밀번호와 들어오는 방법을 보내드려요."], ["체크인 전에 짐을 둘 수 있나요?", "12:00 이후라면 체크인 전에 직접 짐을 객실에 두실 수 있어요. 청소 중일 수 있으니 양해 부탁드려요."], ["얼리 체크인·레이트 체크아웃이 가능한가요?", "레이트 체크아웃은 불가합니다. 당일 청소가 일찍 끝나면 얼리 체크인을 안내해 드릴 수 있어요."]],
     ctaH: "나고야 여행은 M's House 사카에에서.",
     capDiningView: "다이닝에서 다다미방과 거실을 바라본 모습.", capNight: "밤의 거실.", capCoffee: "커피 도구가 갖춰져 있어요.",
     capLiving: "다 함께 모일 수 있는 거실.", capTable: "원형 테이블에서 모든 방이 보여요.", capBed: "다다미방의 나무 격자 헤드보드.", capSliding: "미닫이문을 닫으면 각각의 침실로.", capBedDetail: "머리맡의 일본풍 장식.", capKitchen: "IH 레인지가 있는 주방.", capCookware: "냄비, 프라이팬, 칼 등 조리도구 완비.", capTableware: "흰 식기와 젓가락도 인원수만큼.", capBaby: "유아용 의자와 어린이 식기."
