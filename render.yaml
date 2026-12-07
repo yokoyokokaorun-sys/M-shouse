@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: m-shouse
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
