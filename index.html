@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>M's House Sakae 6C | エムズハウス栄 6C – Nagoya</title>
-<meta name="description" content="名古屋・栄の一棟マンション内の2DKのお部屋。大須観音駅徒歩7分、伏見駅徒歩8分。セルフチェックイン、無料Wi-Fi、洗濯機付き。">
+<title>エムズハウス栄 6C｜名古屋・伏見の和モダン2DK貸切</title>
+<meta name="description" content="名古屋・伏見駅徒歩8分、畳の和室と洋室がある和モダンな2DK（40㎡）の貸切。最大7名、ベッド5台。名古屋駅へ地下鉄1駅、大須・科学館も徒歩圏内。">
+<meta property="og:title" content="M's House Sakae 6C | Nagoya">
+<meta property="og:description" content="和モダンな2DK貸切・最大7名・伏見駅徒歩8分">
+<meta property="og:image" content="images/hero.jpg">
 <link rel="alternate" hreflang="ja" href="?lang=ja">
 <link rel="alternate" hreflang="en" href="?lang=en">
 <link rel="alternate" hreflang="zh-Hans" href="?lang=zh-Hans">
@@ -14,73 +17,128 @@
 </head>
 <body>
 <header class="top">
-  <div class="brand">M's House <span>Sakae 6C</span></div>
+  <a class="brand" href="#">M's House <span>Sakae 6C</span></a>
   <nav class="langs" aria-label="Language">
     <button data-lang="ja">日本語</button>
-    <button data-lang="en">English</button>
-    <button data-lang="zh-Hans">简体中文</button>
-    <button data-lang="zh-Hant">繁體中文</button>
+    <button data-lang="en">EN</button>
+    <button data-lang="zh-Hans">简体</button>
+    <button data-lang="zh-Hant">繁體</button>
     <button data-lang="ko">한국어</button>
   </nav>
 </header>
 
-<section class="hero">
+<section class="hero" style="background-image:url(images/hero.jpg)">
+  <div class="hero-shade"></div>
   <div class="hero-inner">
     <p class="eyebrow" data-i18n="eyebrow"></p>
     <h1 data-i18n="title"></h1>
     <p class="lead" data-i18n="lead"></p>
-    <div class="cta">
-      <a class="btn primary todo" href="#" data-i18n="bookAirbnb"></a>
-      <a class="btn todo" href="#" data-i18n="bookBooking"></a>
-    </div>
+    <ul class="badges">
+      <li>★ 5.0 · <span data-i18n="reviews"></span></li>
+      <li data-i18n="superhost"></li>
+    </ul>
+    <a class="btn primary book" href="#" data-i18n="book"></a>
   </div>
 </section>
 
-<main>
-  <section class="facts">
-    <div><strong data-i18n="factLayoutK"></strong><span data-i18n="factLayoutV"></span></div>
-    <div><strong data-i18n="factGuestsK"></strong><span class="todo-text" data-i18n="factGuestsV"></span></div>
-    <div><strong data-i18n="factInK"></strong><span>16:00 –</span></div>
-    <div><strong data-i18n="factOutK"></strong><span>– 10:00</span></div>
-  </section>
+<section class="highlights wrap">
+  <div><b data-i18n="h1t"></b><span data-i18n="h1d"></span></div>
+  <div><b data-i18n="h2t"></b><span data-i18n="h2d"></span></div>
+  <div><b data-i18n="h3t"></b><span data-i18n="h3d"></span></div>
+  <div><b data-i18n="h4t"></b><span data-i18n="h4d"></span></div>
+</section>
 
-  <section>
-    <h2 data-i18n="aboutH"></h2>
-    <p data-i18n="aboutP"></p>
-    <div class="gallery">
-      <div class="ph" data-i18n="photo"></div>
-      <div class="ph" data-i18n="photo"></div>
-      <div class="ph" data-i18n="photo"></div>
+<main>
+  <section class="wrap intro">
+    <div class="intro-text">
+      <h2 data-i18n="aboutH"></h2>
+      <p data-i18n="aboutP1"></p>
+      <p data-i18n="aboutP2"></p>
+    </div>
+    <div class="mosaic">
+      <img src="images/dining-view.jpg" alt="" loading="lazy" data-cap="capDiningView">
+      <img src="images/living-night.jpg" alt="" loading="lazy" data-cap="capNight">
+      <img src="images/coffee.jpg" alt="" loading="lazy" data-cap="capCoffee">
     </div>
   </section>
 
-  <section>
+  <section class="wrap">
+    <h2 data-i18n="roomsH"></h2>
+    <div class="rooms">
+      <article><img src="images/washitsu.jpg" alt="" loading="lazy" data-cap="r1t"><h3 data-i18n="r1t"></h3><p class="beds" data-i18n="r1b"></p><p data-i18n="r1d"></p></article>
+      <article><img src="images/yoshitsu.jpg" alt="" loading="lazy" data-cap="r2t"><h3 data-i18n="r2t"></h3><p class="beds" data-i18n="r2b"></p><p data-i18n="r2d"></p></article>
+      <article><img src="images/dining.jpg" alt="" loading="lazy" data-cap="r3t"><h3 data-i18n="r3t"></h3><p class="beds" data-i18n="r3b"></p><p data-i18n="r3d"></p></article>
+      <article><img src="images/bath.jpg" alt="" loading="lazy" data-cap="r4t"><h3 data-i18n="r4t"></h3><p class="beds" data-i18n="r4b"></p><p data-i18n="r4d"></p></article>
+    </div>
+  </section>
+
+  <section class="wrap plan">
+    <img src="images/floorplan.jpg" alt="" loading="lazy" data-cap="planH">
+    <div>
+      <h2 data-i18n="planH"></h2>
+      <p data-i18n="planP"></p>
+      <ul class="sleep" data-i18n-list="sleep"></ul>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2 data-i18n="galleryH"></h2>
+    <div class="gallery">
+      <img src="images/living.jpg" alt="" loading="lazy" data-cap="capLiving">
+      <img src="images/table.jpg" alt="" loading="lazy" data-cap="capTable">
+      <img src="images/bed.jpg" alt="" loading="lazy" data-cap="capBed">
+      <img src="images/sliding-door.jpg" alt="" loading="lazy" data-cap="capSliding">
+      <img src="images/bed-detail.jpg" alt="" loading="lazy" data-cap="capBedDetail">
+      <img src="images/kitchen.jpg" alt="" loading="lazy" data-cap="capKitchen">
+      <img src="images/cookware.jpg" alt="" loading="lazy" data-cap="capCookware">
+      <img src="images/tableware.jpg" alt="" loading="lazy" data-cap="capTableware">
+      <img src="images/baby.jpg" alt="" loading="lazy" data-cap="capBaby">
+    </div>
+  </section>
+
+  <section class="wrap">
     <h2 data-i18n="amenH"></h2>
-    <ul class="amen" data-i18n-list="amen"></ul>
+    <div class="amen-groups" data-i18n-groups="amen"></div>
   </section>
 
-  <section>
-    <h2 data-i18n="accessH"></h2>
-    <p class="addr">〒460-0008 愛知県名古屋市中区栄1丁目24番38号 エムズハウス栄 6C<br>
-      <span>1-24-38 Sakae, Naka-ku, Nagoya, Aichi 460-0008, Japan</span></p>
-    <ul data-i18n-list="access"></ul>
-    <a class="btn" href="https://maps.app.goo.gl/bKRTDtwxs9ZHsf7y6" target="_blank" rel="noopener" data-i18n="map"></a>
+  <section class="wrap access">
+    <div>
+      <h2 data-i18n="accessH"></h2>
+      <p class="addr">〒460-0008 愛知県名古屋市中区栄1丁目24番38号 エムズハウス栄 6C<br>
+        <span>1-24-38 Sakae, Naka-ku, Nagoya, Aichi 460-0008, Japan</span></p>
+      <ul data-i18n-list="access"></ul>
+      <h3 data-i18n="nearH"></h3>
+      <ul class="near" data-i18n-list="near"></ul>
+      <a class="btn" href="https://maps.app.goo.gl/bKRTDtwxs9ZHsf7y6" target="_blank" rel="noopener" data-i18n="map"></a>
+    </div>
+    <div class="access-photos">
+      <figure><img src="images/gate.jpg" alt="" loading="lazy" data-cap="capGate"><figcaption data-i18n="capGate"></figcaption></figure>
+      <figure><img src="images/building.jpg" alt="" loading="lazy" data-cap="capBuilding"><figcaption data-i18n="capBuilding"></figcaption></figure>
+    </div>
   </section>
 
-  <section>
-    <h2 data-i18n="rulesH"></h2>
-    <ul data-i18n-list="rules"></ul>
+  <section class="wrap two">
+    <div>
+      <h2 data-i18n="rulesH"></h2>
+      <ul data-i18n-list="rules"></ul>
+    </div>
+    <div>
+      <h2 data-i18n="faqH"></h2>
+      <dl class="faq" data-i18n-faq="faq"></dl>
+    </div>
   </section>
 
-  <section>
-    <h2 data-i18n="faqH"></h2>
-    <dl class="faq" data-i18n-faq="faq"></dl>
+  <section class="cta-end">
+    <h2 data-i18n="ctaH"></h2>
+    <a class="btn primary book" href="#" data-i18n="book"></a>
   </section>
 </main>
 
-<footer>
-  <p>© M's House Sakae 6C</p>
-</footer>
+<footer><p>© M's House Sakae 6C · Nagoya, Japan</p></footer>
+
+<div class="sticky-book"><span data-i18n="stickyT"></span><a class="btn primary book" href="#" data-i18n="bookShort"></a></div>
+
+<div class="lightbox" hidden><button class="lb-close" aria-label="close">×</button><img alt=""><p></p></div>
 
 <script src="i18n.js"></script>
 </body>
