@@ -1,5 +1,5 @@
 // 5言語の原稿（Airbnb掲載ページと施設資料をもとに作成）
-const AIRBNB = { ja: "https://www.airbnb.jp/rooms/1772325567415739030", other: "https://www.airbnb.com/rooms/1772325567415739030" };
+const AIRBNB_URL = "https://www.airbnb.com/rooms/1772325567415739030?pp=4k9ua6dz&dlid=1lArd5gNiqrhMpUTltunatBZiUw96pjzZECSdAoVRXM";
 
 const T = {
   ja: {
@@ -278,7 +278,7 @@ function apply(lang) {
     }));
   });
   document.querySelectorAll("img[data-cap]").forEach(img => { img.alt = d[img.dataset.cap] || ""; });
-  document.querySelectorAll("a.book").forEach(a => { a.href = lang === "ja" ? AIRBNB.ja : AIRBNB.other; a.target = "_blank"; a.rel = "noopener"; });
+  document.querySelectorAll("a.book").forEach(a => { a.href = AIRBNB_URL; a.target = "_blank"; a.rel = "noopener"; });
   document.querySelectorAll(".langs button").forEach(b => b.classList.toggle("on", b.dataset.lang === lang));
   localStorage.setItem("lang", lang);
   const u = new URL(location); u.searchParams.set("lang", lang); history.replaceState(null, "", u);
