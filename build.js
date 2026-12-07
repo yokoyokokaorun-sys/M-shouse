@@ -196,6 +196,8 @@ ${GSC_TOKEN ? `<meta name="google-site-verification" content="${GSC_TOKEN}">\n` 
   await browser.close();
 
   fs.copyFileSync(path.join(SRC, "style.css"), path.join(OUT, "style.css"));
+  // Google Search Console の所有権確認ファイル（消さないこと）
+  fs.readdirSync(SRC).filter(f => /^google[0-9a-f]+\.html$/.test(f)).forEach(f => fs.copyFileSync(path.join(SRC, f), path.join(OUT, f)));
   fs.cpSync(path.join(SRC, "images"), path.join(OUT, "images"), { recursive: true });
   fs.writeFileSync(path.join(OUT, "main.js"), `// 写真をタップで拡大
 const lb = document.querySelector(".lightbox");
