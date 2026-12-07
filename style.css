@@ -22,6 +22,14 @@ h3{font-size:18px;margin:14px 0 4px}
 .lead{max-width:620px;font-size:clamp(15px,1.8vw,17px);opacity:.95;margin:0 0 14px}
 .badges{list-style:none;padding:0;margin:0 0 20px;display:flex;gap:8px;flex-wrap:wrap}
 .badges li{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(4px);padding:4px 12px;border-radius:999px;font-size:13px}
+.badges a{color:#fff;text-decoration:none}
+.rev-note{color:var(--muted);font-size:13px;margin-top:-8px}
+.reviews{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 20px}
+.reviews blockquote{margin:0;background:var(--card);border-radius:var(--radius);padding:34px 24px 20px;position:relative;box-shadow:0 4px 16px rgba(60,40,20,.06)}
+.reviews blockquote::before{content:"“";position:absolute;top:-6px;left:16px;font-size:56px;color:var(--accent);opacity:.35;font-family:Georgia,serif}
+.reviews p{margin:0 0 10px;font-size:15px}
+.reviews footer{font-size:13px;color:var(--muted);padding:0;text-align:left}
+@media(max-width:900px){.reviews{grid-template-columns:1fr}}
 .btn{display:inline-block;padding:12px 22px;border-radius:999px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .hero .btn.primary{box-shadow:0 6px 20px rgba(0,0,0,.25)}
