@@ -12,7 +12,7 @@ const OUT = path.join(SRC, "dist");
 const LANGS = {
   ja: {
     dir: "", hreflang: "ja", ogLocale: "ja_JP",
-    title: "エムズハウス栄 6C｜名古屋・伏見の和モダン2DK貸切 最大7名",
+    title: "M's House Sakae 6C｜名古屋・伏見の和モダン2DK貸切 最大7名",
     desc: "名古屋・伏見駅徒歩8分、畳の和室と洋室がある和モダンな2DK（40㎡）を一室まるごと貸切。最大7名・ベッド5台、キッチン・洗濯機付き。名古屋駅へ地下鉄1駅、大須・科学館・バンテリンドームへのお出かけにも便利です。",
     street: "栄1丁目24番38号 エムズハウス栄 6C", locality: "名古屋市中区", region: "愛知県"
   },
@@ -50,7 +50,8 @@ function jsonLd(l) {
   return {
     "@context": "https://schema.org",
     "@type": "LodgingBusiness",
-    name: l === "ja" ? "エムズハウス栄 6C" : "M's House Sakae 6C",
+    name: "M's House Sakae 6C",
+    alternateName: "エムズハウス栄 6C",
     description: L.desc,
     url: url(l),
     image: imgs,
