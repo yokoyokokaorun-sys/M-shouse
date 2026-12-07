@@ -45,4 +45,49 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ms-house-sakae.netlify.app/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://ms-house-sakae.netlify.app/ko/"/>
   </url>
+  <url>
+    <loc>https://ms-house-sakae.netlify.app/live/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ms-house-sakae.netlify.app/live/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ms-house-sakae.netlify.app/en/live/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ms-house-sakae.netlify.app/zh-hans/live/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ms-house-sakae.netlify.app/zh-hant/live/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ms-house-sakae.netlify.app/ko/live/"/>
+  </url>
+  <url>
+    <loc>https://ms-house-sakae.netlify.app/en/live/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ms-house-sakae.netlify.app/live/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ms-house-sakae.netlify.app/en/live/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ms-house-sakae.netlify.app/zh-hans/live/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ms-house-sakae.netlify.app/zh-hant/live/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ms-house-sakae.netlify.app/ko/live/"/>
+  </url>
+  <url>
+    <loc>https://ms-house-sakae.netlify.app/zh-hans/live/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ms-house-sakae.netlify.app/live/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ms-house-sakae.netlify.app/en/live/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ms-house-sakae.netlify.app/zh-hans/live/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ms-house-sakae.netlify.app/zh-hant/live/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ms-house-sakae.netlify.app/ko/live/"/>
+  </url>
+  <url>
+    <loc>https://ms-house-sakae.netlify.app/zh-hant/live/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ms-house-sakae.netlify.app/live/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ms-house-sakae.netlify.app/en/live/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ms-house-sakae.netlify.app/zh-hans/live/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ms-house-sakae.netlify.app/zh-hant/live/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ms-house-sakae.netlify.app/ko/live/"/>
+  </url>
+  <url>
+    <loc>https://ms-house-sakae.netlify.app/ko/live/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ms-house-sakae.netlify.app/live/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ms-house-sakae.netlify.app/en/live/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://ms-house-sakae.netlify.app/zh-hans/live/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ms-house-sakae.netlify.app/zh-hant/live/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ms-house-sakae.netlify.app/ko/live/"/>
+  </url>
 </urlset>

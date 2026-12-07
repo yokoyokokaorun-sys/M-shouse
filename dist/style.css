@@ -101,3 +101,4 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 20px 90p
   .sticky-book{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 14px;align-items:center;justify-content:space-between;gap:10px;font-size:13px}
   .sticky-book .btn{padding:10px 18px;font-size:14px}
 }
+.live-link{margin-left:8px;margin-top:8px}.live-hero{min-height:60vh}
